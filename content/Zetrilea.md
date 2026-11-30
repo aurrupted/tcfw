@@ -13,7 +13,7 @@ title: Zetrilea
       <td colspan="2" class="infobox-image">
 
 ![[zetriavatar.png]]
-*@username or text*
+*Zetrilea's Avatar*
 
 </td>
     </tr>
