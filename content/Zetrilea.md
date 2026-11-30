@@ -55,7 +55,7 @@ title: Zetrilea
 </table>
 
 > "In an empty horizon where mortals fall, will you see what lies beyond the night?"
-> — Find Your Flame — Nulllscape
+> — Find Your Flame — Nullscape
 
 ## Description
 - - -
