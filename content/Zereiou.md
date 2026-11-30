@@ -59,6 +59,7 @@ Zereiou is a so945[^1] creative and artistic person. They draw to express themse
 - - -
 Did you know...
 - If they hadn't met their friend in a game, they wouldn't know how to draw.
+- She is classmates with [[Takamari]]
 - He is a planner in most relationships.
 
 ## Boundaries
@@ -71,4 +72,4 @@ Did you know...
 ## Stories
 Not available.
 
-[^1]: So945 is a valid tritype combination (With the dominant instinct of "Social) in the Enneagram typology system.
+[^1]: So945 is a valid tritype combination (With the dominant instinct of "Social") in the Enneagram typology system.
